@@ -1,0 +1,45 @@
+Retrieving project…
+Deploying duaputra2015-9081s-projects/magic-app
+Uploading [--------------------] (0.0B/108.1KB)
+Uploading [=====---------------] (28.9KB/108.1KB)
+Uploading [============--------] (68.8KB/108.1KB)
+Uploading [===============-----] (84.8KB/108.1KB)
+Uploading [====================] (108.1KB/108.1KB)
+Inspect: https://vercel.com/duaputra2015-9081s-projects/magic-app/7D2QhkBCZ21uqx3f2bjrNLFVc1pr [3s]
+Production: https://magic-dxfpcbknl-duaputra2015-9081s-projects.vercel.app [3s]
+https://magic-dxfpcbknl-duaputra2015-9081s-projects.vercel.appBuilding...
+Building...
+Building: Running build in Portland, USA (West) – pdx1 (Turbo Build Machine)
+Building: Build machine configuration: 30 cores, 60 GB
+Building: Retrieving list of deployment files...
+Building: Downloading 49 deployment files...
+Building: Restored build cache from previous deployment (8yazR3r84gSDUXz8wNyiG8ABxZHQ)
+Building: Running "vercel build"
+Building: Vercel CLI 50.32.4
+Building: Installing dependencies...
+Building: up to date in 888ms
+Building: 73 packages are looking for funding
+Building: run `npm fund` for details
+Building: Running "npm run build"
+Building: > magic-app@2.0.0 build
+Building: > tsc -b && vite build
+Building: vite v5.4.21 building for production...
+Building: transforming...
+Building: ✓ 1981 modules transformed.
+Building: rendering chunks...
+Building: computing gzip size...
+Building: dist/index.html                   0.60 kB │ gzip:   0.34 kB
+Building: dist/assets/index-D3965bHJ.css   55.51 kB │ gzip:   9.03 kB
+Building: dist/assets/vendor-uAqhda6B.js  257.38 kB │ gzip:  83.32 kB
+Building: dist/assets/solana-DRiqV99T.js  273.26 kB │ gzip:  81.46 kB
+Building: dist/assets/index-CtQRknNX.js   540.06 kB │ gzip: 148.61 kB
+Building: ✓ built in 5.57s
+Building: (!) Some chunks are larger than 500 kB after minification. Consider:
+Building: - Using dynamic import() to code-split the application
+Building: - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+Building: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Building: Build Completed in /vercel/output [11s]
+Building: Deploying outputs...
+[2K[1A[2K[GProduction: https://magic-dxfpcbknl-duaputra2015-9081s-projects.vercel.app [24s]
+Completing...
+Aliased: https://app.magiccash.io [24s]
